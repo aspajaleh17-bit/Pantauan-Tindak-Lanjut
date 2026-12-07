@@ -1,0 +1,6 @@
+{
+  "name": "Asisten Narasi Capaian Kinerja · Subbag TU Dit. Sarana",
+  "description": "Asisten penyusun draf narasi kendala dan tindak lanjut capaian kinerja bulanan berbasis dokumen resmi untuk Sub Bagian Tata Usaha, Direktorat Sarana Perkeretaapian.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
